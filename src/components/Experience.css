@@ -1,0 +1,28 @@
+.career{background:#f0eafa;color:#241632}
+.career-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:25px;border-bottom:1px solid #d3c5e3;padding-bottom:27px}
+.career-intro .eyebrow{color:#65488d;margin:0 0 12px}
+.career-intro h2{font-size:clamp(2.25rem,5vw,4.7rem);letter-spacing:-.063em;line-height:.98;margin:0 0 15px}
+.career-summary{max-width:58ch;color:#574763;line-height:1.7;margin:0}
+.career-cv{display:flex;gap:12px;align-items:center;border:1px solid #baa8cc;border-radius:12px;padding:12px 17px;background:#f9f6fe;min-width:216px;transition:background .2s ease}
+.career-cv:hover{background:#e8dbf8}
+.career-cv:focus-visible{outline-color:#69478a}
+.career-cv-mark{font:700 .65rem/1 ui-monospace,monospace;color:#eef9f3;background:#254836;border-radius:7px;padding:10px 8px}
+.career-cv strong,.career-cv small{display:block}
+.career-cv small{font-size:.72rem;color:#574763;margin-top:3px}
+.career-strategy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:24px 0 46px}
+.career-strategy article{border:1px solid #d6c7e7;background:#f8f4fe;border-radius:14px;padding:clamp(18px,3vw,34px)}
+.career-strategy article:nth-child(2){background:#e7f6ee;border-color:#bed8c9}
+.career-strategy article>p{font:700 .69rem/1.2 ui-monospace,monospace;letter-spacing:.12em;color:#65488d;margin:0 0 12px}
+.career-strategy article:nth-child(2)>p{color:#315945}
+.career-strategy h3{font-size:clamp(1.45rem,2.5vw,2.15rem);letter-spacing:-.035em;margin:0 0 10px;line-height:1.05}
+.career-strategy article>div{color:#40364a;line-height:1.7}
+.career-history{display:grid;grid-template-columns:minmax(165px, .55fr) minmax(0, 1fr);gap:23px}
+.career-history>h3{font-size:clamp(1.5rem,2.7vw,2.35rem);letter-spacing:-.035em;margin:0}
+.career-history ol{list-style:none;padding:0;margin:0}
+.career-history li{display:grid;grid-template-columns:104px 1fr;gap:16px;border-top:1px solid #d3c5e3;padding:14px 0}
+.career-dates{color:#65488d;font-size:.79rem;font-weight:700;margin:3px 0 0}
+.career-history h4{font-size:1rem;margin:0 0 3px}
+.career-company,.career-context{color:#574763;margin:0;line-height:1.55}
+.career-context{font-size:.88rem;margin-top:5px;max-width:55ch}
+.hero-studio .career-jump{display:inline-block;font-size:.89rem;color:#d8c6fc;margin-top:17px;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:740px){.career-intro,.career-history,.career-strategy{grid-template-columns:1fr}.career-cv{justify-self:start}.career-strategy{padding-bottom:32px}.career-history li{grid-template-columns:83px 1fr;gap:10px}}
